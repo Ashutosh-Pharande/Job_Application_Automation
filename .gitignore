@@ -1,0 +1,23 @@
+# ---------- IDE ----------
+.vscode/
+
+# ---------- ENV ----------
+.env
+
+# ---------- Python ----------
+venv/
+__pycache__/
+*.pyc
+
+# ---------- Backend ----------
+backend/uploads/
+backend/venv/
+
+# ---------- Frontend ----------
+node_modules/
+.next/
+out/
+build/
+
+# ---------- Logs ----------
+*.log

@@ -35,3 +35,6 @@ pdfplumber==0.11.4
 
 # Utilities
 python-dateutil==2.8.2
+
+# LangChain for CrewAI LLM integration
+langchain-google-genai==0.0.6

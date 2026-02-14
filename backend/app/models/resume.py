@@ -1,3 +1,8 @@
+"""
+COMPLETE Resume Model - WITH JobMatch Relationship
+File: backend/app/models/resume.py
+"""
+
 from sqlalchemy import Column, Integer, String, DateTime, JSON, ForeignKey, Text
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
@@ -36,3 +41,5 @@ class Resume(Base):
     # Relationships
     user = relationship("User", back_populates="resumes")
     applications = relationship("Application", back_populates="resume")
+    jobs = relationship("Job", back_populates="resume")
+    matches = relationship("JobMatch", back_populates="resume", cascade="all, delete-orphan")  # ← NEW
